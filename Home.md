@@ -1,0 +1,8 @@
+Welcome to the geocloud2 wiki!
+
+## Development snippets
+
+```
+[admin@rsdemo gc2]$ cd /home/admin/dockerfiles/docker-compose/local/gc2
+[admin@rsdemo gc2]$ sudo /usr/local/bin/docker-compose up
+```
